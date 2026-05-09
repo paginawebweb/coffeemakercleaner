@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coffee Maker Cleaner - Mantenimiento Profesional</title>
+    <style>
+        body {
+            font-family: 'Helvetica', Arial, sans-serif;
+            margin: 0;
+            color: #333;
+            background-color: #fff;
+            line-height: 1.6;
+        }
+
+        /* Encabezado */
+        header {
+            padding: 20px 50px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 1px solid #eee;
+            position: sticky;
+            top: 0;
+            background: white;
+            z-index: 1000;
+        }
+        .logo {
+            font-weight: bold;
+            font-size: 1.4rem;
+            color: #000;
+        }
+        .accent { color: #00BFFF; } /* Celeste */
+        
+        nav a {
+            margin-left: 20px;
+            text-decoration: none;
+            color: #666;
+            font-size: 0.9rem;
+        }
+
+        /* Sección Principal */
+        .hero {
+            text-align: center;
+            padding: 60px 20px;
+            background: linear-gradient(to bottom, #f9f9f9, #fff);
+        }
+        h1 {
+            color: #000;
+            font-size: 2.8rem;
+            margin-bottom: 10px;
+        }
+        
+        .product-image-main {
+            width: 280px;
+            margin: 20px 0;
+            filter: drop-shadow(0 10px 15px rgba(0,0,0,0.1));
+        }
+
+        /* Contenedor de Formatos */
+        .formats-container {
+            display: flex;
+            justify-content: center;
+            gap: 25px;
+            padding: 50px;
+            flex-wrap: wrap;
+        }
+        .card {
+            border: 1px solid #eee;
+            padding: 30px 20px;
+            width: 220px;
+            text-align: center;
+            border-radius: 8px;
+            transition: 0.3s;
+            background: white;
+        }
+        .card:hover {
+            border-color: #00BFFF;
+            transform: translateY(-5px);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+        }
+        .card h3 {
+            font-size: 1.5rem;
+            margin: 10px 0;
+        }
+
+        /* Botones */
+        .btn {
+            background: #000;
+            color: #fff;
+            padding: 12px 30px;
+            border: none;
+            cursor: pointer;
+            text-transform: uppercase;
+            font-size: 0.8rem;
+            font-weight: bold;
+            border-radius: 4px;
+            transition: 0.3s;
+        }
+        .btn:hover {
+            background: #333;
+        }
+        .btn-outline {
+            background: transparent;
+            border: 1px solid #000;
+            color: #000;
+            margin-top: 15px;
+            padding: 8px 20px;
+        }
+        .btn-outline:hover {
+            background: #00BFFF;
+            border-color: #00BFFF;
+            color: #fff;
+        }
+
+        footer {
+            text-align: center;
+            padding: 40px;
+            background: #f1f1f1;
+            font-size: 0.8rem;
+            color: #888;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="logo">COFFEE <span class="accent">CLEANER</span></div>
+    <nav>
+        <a href="#">Inicio</a>
+        <a href="#formatos">Formatos</a>
+        <a href="mailto:contacto@ejemplo.com">Contacto</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <h1>Limpieza profunda para <br>un café <span class="accent">impecable</span></h1>
+    <p>Elimina el sarro y los residuos de aceite con nuestra fórmula profesional.</p>
+    
+    <!-- Imagen que proporcionaste -->
+    <img src="muestra.jpeg" alt="Coffee Maker Cleaner" class="product-image-main">
+    
+    <br>
+    <button class="btn" onclick="document.getElementById('formatos').scrollIntoView({behavior: 'smooth'})">
+        Ver Presentaciones
+    </button>
+</section>
+
+<section id="formatos" class="formats-container">
+    <!-- Botella 200ml -->
+    <div class="card">
+        <span style="font-size: 40px;">💧</span>
+        <h3>200ml</h3>
+        <p>Uso individual / Viaje</p>
+        <button class="btn btn-outline" onclick="agregarAlCarrito('200ml')">Comprar</button>
+    </div>
+
+    <!-- Botella 236ml (La de la foto) -->
+    <div class="card" style="border-color: #00BFFF;">
+        <span style="font-size: 40px;">✨</span>
+        <h3>236ml</h3>
+        <p>Tamaño Estándar Hogar</p>
+        <button class="btn btn-outline" onclick="agregarAlCarrito('236ml')">Comprar</button>
+    </div>
+
+    <!-- Botella 750ml -->
+    <div class="card">
+        <span style="font-size: 40px;">☕</span>
+        <h3>750ml</h3>
+        <p>Tamaño Profesional Barista</p>
+        <button class="btn btn-outline" onclick="agregarAlCarrito('750ml')">Comprar</button>
+    </div>
+</section>
+
+<footer>
+    &copy; 2026 Coffee Maker Cleaner - Navojoa, Sonora. <br>
+    Diseño elegante y minimalista.
+</footer>
+
+<script>
+    // Función para que los botones de compra "funcionen"
+    function agregarAlCarrito(tamano) {
+        alert("Has seleccionado el limpiador de " + tamano + ". ¡Tu cafetera te lo agradecerá!");
+    }
+</script>
+
+</body>
+</html>
